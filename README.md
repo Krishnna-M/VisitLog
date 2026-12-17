@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/5cf2721f-446e-48e4-a71c-ff0184b16e6c
+
 # VisitLog
 
 A small SwiftUI shop visit logger for iOS 17+. It uses SwiftData for local storage and a UUID-keyed local fake server to demonstrate retry-safe sync. There are no third-party libraries.
@@ -9,3 +13,12 @@ A small SwiftUI shop visit logger for iOS 17+. It uses SwiftData for local stora
 - What the sync demo does: It uses a local fake server, not a real online service. “Shop closed” is set to fail sync, and “Not interested” stays pending.
 - How to run tests: Use the provided Xcode test scheme or the test command in the README.
 - What’s unfinished: The fake server isn’t a real backend, and photos are saved locally but aren’t uploaded.
+
+
+
+
+https://github.com/user-attachments/assets/090d3aeb-2a65-4ddc-8cdf-6e645578a56e
+
+
+
+
